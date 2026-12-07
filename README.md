@@ -2,9 +2,9 @@
 <h3 align="center">Full-Stack Software Engineer · Computer Engineer · MSc in Artificial Intelligence student</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full--Stack-Developer-2ea44f?style=for-the-badge" alt="Full-Stack Developer"/>
-  <img src="https://img.shields.io/badge/AI-%26%20Machine%20Learning-8A2BE2?style=for-the-badge" alt="AI & ML"/>
-  <img src="https://img.shields.io/badge/Based%20in-Spain%20🇪🇸-red?style=for-the-badge" alt="Spain"/>
+  <img src="assets/badges/hdr-fullstack.svg" alt="Full-Stack Developer"/>
+  <img src="assets/badges/hdr-ai.svg" alt="AI & Machine Learning"/>
+  <img src="assets/badges/hdr-spain.svg" alt="Based in Spain"/>
   <img src="https://komarev.com/ghpvc/?username=SergioGVSI&style=for-the-badge&color=blueviolet&label=Profile%20views" alt="Profile views"/>
 </p>
 
@@ -124,57 +124,55 @@ Specialization in **Computing**: algorithm design, machine learning, artificial 
 ### 🛠️ Tech stack
 
 **Languages**<br>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+<img src="assets/badges/java.svg" alt="Java"/>
+<img src="assets/badges/csharp.svg" alt="C#"/>
+<img src="assets/badges/python.svg" alt="Python"/>
+<img src="assets/badges/typescript.svg" alt="TypeScript"/>
+<img src="assets/badges/javascript.svg" alt="JavaScript"/>
+<img src="assets/badges/cpp.svg" alt="C++"/>
+<img src="assets/badges/c.svg" alt="C"/>
+<img src="assets/badges/php.svg" alt="PHP"/>
+<img src="assets/badges/haskell.svg" alt="Haskell"/>
+<img src="assets/badges/html5.svg" alt="HTML5"/>
+<img src="assets/badges/css.svg" alt="CSS"/>
 
 **Frameworks**<br>
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Avalonia](https://img.shields.io/badge/Avalonia%20UI-8B44AC?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Play Framework](https://img.shields.io/badge/Play%20Framework-92D13D?style=flat-square&logoColor=white)
+<img src="assets/badges/dotnet.svg" alt=".NET"/>
+<img src="assets/badges/avalonia.svg" alt="Avalonia"/>
+<img src="assets/badges/angular.svg" alt="Angular"/>
+<img src="assets/badges/play.svg" alt="Play Framework"/>
 
 **AI / Data**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+<img src="assets/badges/pytorch.svg" alt="PyTorch"/>
+<img src="assets/badges/sklearn.svg" alt="scikit-learn"/>
+<img src="assets/badges/numpy.svg" alt="NumPy"/>
+<img src="assets/badges/pandas.svg" alt="Pandas"/>
+<img src="assets/badges/jupyter.svg" alt="Jupyter"/>
+<img src="assets/badges/cuda.svg" alt="CUDA"/>
 
 **Databases & infrastructure**<br>
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)
+<img src="assets/badges/mysql.svg" alt="MySQL"/>
+<img src="assets/badges/proxmox.svg" alt="Proxmox"/>
+<img src="assets/badges/linux.svg" alt="Linux"/>
+<img src="assets/badges/windows.svg" alt="Windows"/>
 
 **Tools & methodologies**<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat-square&logo=scrumalliance&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<img src="assets/badges/git.svg" alt="Git"/>
+<img src="assets/badges/github.svg" alt="GitHub"/>
+<img src="assets/badges/azuredevops.svg" alt="Azure DevOps"/>
+<img src="assets/badges/scrum.svg" alt="Scrum"/>
+<img src="assets/badges/visualstudio.svg" alt="Visual Studio"/>
+<img src="assets/badges/vscode.svg" alt="VS Code"/>
 
 ---
 
-### 📊 GitHub stats
+### 🐍 Contributions
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SergioGVSI&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergioGVSI&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SergioGVSI&theme=github-compact&hide_border=true" alt="Activity graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SergioGVSI/SergioGVSI/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/SergioGVSI/SergioGVSI/output/github-snake.svg" alt="Contribution snake"/>
+  </picture>
 </p>
 
 ---
